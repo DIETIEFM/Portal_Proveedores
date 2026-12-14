@@ -18,8 +18,8 @@ El mismo sitio de IIS de Lavadas sirve esta web cuando la petición entra por la
 
 | Ambiente   | En la laptop             | Internet (Cloudflare)                     | Carpeta de la web                 |
 |------------|--------------------------|-------------------------------------------|-----------------------------------|
-| QA         | https://localhost:9446   | https://proveedoresqa.desarrollos-ef.com  | `C:\inetpub\LavadasQAProveedores` |
-| Producción | https://localhost:8446   | https://proveedores.desarrollos-ef.com    | `C:\inetpub\LavadasProveedores`   |
+| QA         | https://localhost:9011   | https://proveedoresqa.desarrollos-ef.com  | `C:\inetpub\LavadasQAProveedores` |
+| Producción | https://localhost:9010   | https://proveedores.desarrollos-ef.com    | `C:\inetpub\LavadasProveedores`   |
 
 Seguridad (la aplica el servidor, no esta web):
 

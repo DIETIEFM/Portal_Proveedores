@@ -18,7 +18,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $raiz = Split-Path -Parent $PSScriptRoot
 if (-not $Carpeta) { $Carpeta = if ($Ambiente -eq 'QA') { 'C:\inetpub\LavadasQAProveedores' } else { 'C:\inetpub\LavadasProveedores' } }
-$puerto = if ($Ambiente -eq 'QA') { 9446 } else { 8446 }
+$puerto = if ($Ambiente -eq 'QA') { 9011 } else { 9010 }
 
 Push-Location $raiz
 try {
