@@ -1,0 +1,91 @@
+/* Identidad de Excellence Freights (la misma paleta del ERP EFM). */
+:root {
+  --azul: #0e5c9e;
+  --azul-oscuro: #0a4878;
+  --dorado: #f5b73d;
+  --fondo: #f1f3f5;
+  --tarjeta: #ffffff;
+  --borde: #e3e8ec;
+  --texto: #2c3e50;
+  --tenue: #6b7c8c;
+  --amb-fondo: #fdf0d0; --amb: #8a5a00;
+  --azl-fondo: #e4eef8; --azl: #0e5c9e;
+  --vrd-fondo: #ddf3ea; --vrd: #177a50;
+  --roj-fondo: #fadfdf; --roj: #b63636;
+  --gri-fondo: #edf2f6; --gri: #6b7c8c;
+
+  font-family: 'Open Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--texto);
+  background: var(--fondo);
+  font-variant-numeric: tabular-nums;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: var(--fondo); }
+h1 { font-size: 20px; margin: 0 0 12px; }
+h2 { font-size: 16px; margin: 0 0 10px; }
+a { color: var(--azul); }
+
+.barra { background: var(--azul); color: #fff; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; padding: 10px 16px; }
+.barra__marca { display: flex; align-items: center; gap: 12px; font-weight: 600; }
+.marca__logo { height: 32px; }
+.barra__menu { display: flex; gap: 4px; align-items: center; }
+.barra__menu a, .barra__menu .enlace { color: #fff; text-decoration: none; padding: 6px 10px; border-radius: 6px; background: none; border: 0; font: inherit; cursor: pointer; }
+.barra__menu a.active { background: var(--azul-oscuro); box-shadow: inset 0 -2px var(--dorado); }
+
+.contenido { max-width: 960px; margin: 0 auto; padding: 16px; }
+.cargando, .vacio { padding: 24px 16px; text-align: center; color: var(--tenue); }
+
+.tarjeta { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; }
+.sm { font-size: 12.5px; color: var(--tenue); }
+.tenue { color: var(--tenue); }
+.en-linea { display: inline; }
+
+.orden__encabezado { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.orden__folio { font-size: 16px; font-weight: 700; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; align-items: flex-start; }
+.chip { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+.chip--gri { background: var(--gri-fondo); color: var(--gri); }
+.chip--amb { background: var(--amb-fondo); color: var(--amb); }
+.chip--vrd { background: var(--vrd-fondo); color: var(--vrd); }
+.chip--azl { background: var(--azl-fondo); color: var(--azl); }
+.chip--solido { background: var(--roj); color: #fff; }
+
+.kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 6px 16px; margin: 8px 0; }
+.kv b { display: block; font-size: 11.5px; color: var(--tenue); font-weight: 600; }
+.kv b.en-linea { display: inline; font-size: inherit; color: var(--texto); font-weight: 700; }
+
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; margin-bottom: 12px; }
+.pestanas { display: flex; flex-wrap: wrap; gap: 4px; }
+.pestana { border: 1px solid var(--borde); background: var(--tarjeta); color: var(--texto); padding: 6px 12px; border-radius: 999px; font: inherit; cursor: pointer; }
+.pestana--activa { background: var(--azul); border-color: var(--azul); color: #fff; }
+
+.acciones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.boton { display: inline-block; background: var(--azul); color: #fff; border: 1px solid var(--azul); padding: 8px 14px; border-radius: 6px; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.boton:disabled { opacity: .55; cursor: not-allowed; }
+.boton--claro { background: var(--tarjeta); color: var(--azul); }
+
+.formulario { display: grid; gap: 10px; }
+.formulario label { display: grid; gap: 4px; font-weight: 600; font-size: 13px; }
+input, textarea { font: inherit; padding: 8px 10px; border: 1px solid var(--borde); border-radius: 6px; background: #fff; color: var(--texto); width: 100%; }
+input[type='file'] { padding: 6px; }
+.filtros input { width: auto; min-width: 220px; flex: 1 1 220px; max-width: 320px; }
+.marcar { border-top: 1px solid var(--borde); padding-top: 10px; margin-top: 8px; }
+
+.aviso { padding: 8px 12px; border-radius: 8px; background: var(--vrd-fondo); color: var(--vrd); margin: 6px 0; }
+.aviso p { margin: 0; }
+.aviso--error { background: var(--roj-fondo); color: var(--roj); }
+
+.datos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px 16px; margin: 0; }
+.datos dt { font-size: 11.5px; color: var(--tenue); font-weight: 600; }
+.datos dd { margin: 0; overflow-wrap: anywhere; }
+
+.acceso { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px; background: var(--azul); }
+.acceso__marca { display: flex; align-items: center; gap: 12px; color: #fff; font-weight: 600; margin-bottom: 16px; }
+.acceso__tarjeta { width: 100%; max-width: 400px; }
+
+@media (max-width: 560px) {
+  .filtros input { max-width: none; }
+}
